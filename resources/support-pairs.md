@@ -39,6 +39,22 @@
 | ---------- | -------------------------------------------- | -------------------------------------------- |
 | BGBTC-USDC | `0x31011317764E097b28d159a8145B92BFA453F606` | `0xCfb1186F4e93D60E60a8bDd997427D1F33bc372B` |
 
+#### Stablecoins & Soft-pegs
+
+| Pair        | Token 0 Address                              | Token 1 Address                              |
+| ----------- | -------------------------------------------- | -------------------------------------------- |
+| USDGO-USDC  | `0x4cf5920df52f5b1f246e2e38e1786ae1cf03ecf5` | `0xCfb1186F4e93D60E60a8bDd997427D1F33bc372B` |
+
+#### Tokenized Stocks & ETFs
+
+| Pair        | Token 0 Address                              | Token 1 Address                              |
+| ----------- | -------------------------------------------- | -------------------------------------------- |
+| rAAPL-USDT0 | `0xa708ddf058d718fc3444cdc7dbb5b66b3364671c` | `0xe7cd86e13ac4309349f30b3435a9d337750fc82d` |
+| rNVDA-USDT0 | `0x170e1bcf1224f71132515caf25fded22ec1c50f1` | `0xe7cd86e13ac4309349f30b3435a9d337750fc82d` |
+| rSPCX-USDT0 | `0x537fbe7bc90bd4d6b1d259056fd7faa82e46a1be` | `0xe7cd86e13ac4309349f30b3435a9d337750fc82d` |
+| rSPY-USDT0  | `0xaf2e56d0b27e819d24a6d3638a609e5a129b2c63` | `0xe7cd86e13ac4309349f30b3435a9d337750fc82d` |
+| rTSLA-USDT0 | `0xa09c9598a7ef2be720cb8e6f0920561931323735` | `0xe7cd86e13ac4309349f30b3435a9d337750fc82d` |
+
 ### Base
 
 #### Cryptocurrencies
@@ -55,12 +71,6 @@
 | Pair      | Token 0 Address                              | Token 1 Address                              |
 | --------- | -------------------------------------------- | -------------------------------------------- |
 | WETH-USDC | `0x82af49447d8a07e3bd95bd0d56f35241523fbab1` | `0xaf88d065e77c8cC2239327C5EDb3A432268e5831` |
-
-#### Stablecoins & Soft-pegs
-
-| Pair      | Token 0 Address                              | Token 1 Address                              |
-| --------- | -------------------------------------------- | -------------------------------------------- |
-| USDC-USDT | `0xaf88d065e77c8cC2239327C5EDb3A432268e5831` | `0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9` |
 
 ### Robinhood Chain
 
