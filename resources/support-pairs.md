@@ -50,6 +50,7 @@
 | Pair        | Token 0 Address                              | Token 1 Address                              |
 | ----------- | -------------------------------------------- | -------------------------------------------- |
 | rAAPL-USDT0 | `0xa708ddf058d718fc3444cdc7dbb5b66b3364671c` | `0xe7cd86e13ac4309349f30b3435a9d337750fc82d` |
+| rANT-USDT0  | `0x07c372caf66cf2d41b7f4db03ebd19fd05730ef4` | `0xe7cd86e13ac4309349f30b3435a9d337750fc82d` |
 | rNVDA-USDT0 | `0x170e1bcf1224f71132515caf25fded22ec1c50f1` | `0xe7cd86e13ac4309349f30b3435a9d337750fc82d` |
 | rSPCX-USDT0 | `0x537fbe7bc90bd4d6b1d259056fd7faa82e46a1be` | `0xe7cd86e13ac4309349f30b3435a9d337750fc82d` |
 | rSPY-USDT0  | `0xaf2e56d0b27e819d24a6d3638a609e5a129b2c63` | `0xe7cd86e13ac4309349f30b3435a9d337750fc82d` |
